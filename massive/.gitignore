@@ -1,0 +1,16 @@
+build/
+out/
+.vs/
+.idea/
+.vscode/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.user
+*.suo
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+x64/
+Debug/
+Release/
